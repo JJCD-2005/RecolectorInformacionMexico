@@ -1,0 +1,4 @@
+# Recolector de Carreteras Mexico - Dependencias
+aiohttp>=3.9.0
+python-docx>=1.1.0
+pyinstaller>=6.0.0

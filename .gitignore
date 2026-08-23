@@ -1,0 +1,22 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Artefactos de compilación (PyInstaller)
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.spec.bak
+
+# Salidas generadas en tiempo de ejecución
+Reportes_Carreteras/
+datos/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
